@@ -28,4 +28,4 @@ npm run build
 ```
 
 ## 🌐 Live
-https://bhavik41.vercel.app
+[https://bhavikportfolio.bhavikpatel773241.workers.dev/]
